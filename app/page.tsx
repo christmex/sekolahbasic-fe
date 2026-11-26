@@ -246,10 +246,10 @@ export default async function Home() {
                     <div className="bg-white rounded-xl border border-gray-100 overflow-hidden h-full hover:shadow-[0_20px_40px_-4px_rgba(0,0,0,0.1)] hover:-translate-y-1 transition-all duration-300">
                         <div className="relative h-64 overflow-hidden">
                             <Image
-                              src="https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+                              src="/images/batam-center-campus.jpg"
                               alt="Basic Batam Center"
-                              width={800}
-                              height={500}
+                              width={1600}
+                              height={813}
                               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                             />
                             <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent"></div>
